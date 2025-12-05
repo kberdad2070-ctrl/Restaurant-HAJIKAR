@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Hajikar - Cuisine Marocaine Authentique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div><img src="Copilot_20251203_114459.png" alt="photo" width="50px"></div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#" class="tab-link" data-tab="about">À propos</a></li>
+                <li><a href="#" class="tab-link" data-tab="menu">Menu</a></li>
+                <li><a href="#" class="tab-link" data-tab="gallery">Galerie</a></li>
+                <li><a href="#" class="tab-link" data-tab="contact">Contact</a></li>
+                <li><a href="#" class="tab-link" data-tab="testimonials">Témoignages</a></li>
+                <li><a href="#" class="btn">Réservation</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Section X-->
+    <section class="X" id="home">
+        <div class="container">
+            <div class="X-content">
+                <h1>Restaurant Hajikar</h1>
+                <p>Découvrez la cuisine marocaine authentique dans une atmosphère chaleureuse et accueillante. Nos plats sont préparés avec des ingrédients frais et des recettes traditionnelles transmises de génération en génération.</p>
+                <div class="X-btns">
+                    <a href="#" class="btn tab-link" data-tab="menu">Voir le menu</a>
+                    <a href="#" class="btn btn-secondary tab-link" data-tab="contact">Réserver une table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Onglets -->
+<section class="tabs-section section-padding">
+    <div class="container">
+        <div class="tabs-navigation">
+            <button class="tab-btn active" data-tab="about">À propos</button>
+            <button class="tab-btn" data-tab="menu">Menu</button>
+            <button class="tab-btn" data-tab="gallery">Galerie</button>
+            <button class="tab-btn" data-tab="contact">Contact</button>
+            <button class="tab-btn" data-tab="testimonials">Témoignages</button>
+        </div>
+
+        <!-- Onglet À propos -->
+        <div class="tab-content active" id="about-tab">
+            <h2 class="text-center">Notre Histoire</h2>
+            <div class="about-container">
+                <div class="about-img">
+                    <img id="rotating-image" src="sora mn fo9 couscous.jpg" alt="Intérieur du restaurant Hajikar">
+                </div>
+                <div class="about-content">
+                    <h3>Une tradition familiale depuis 2025</h3>
+                    <p>Le nom « Hajikar » est formé à partir des prénoms Hajar et Karima. Nous avons créé ce site web pour présenter nos traditions et mettre en valeur la richesse de la cuisine marocaine.</p>
+                    <p>À travers ce restaurant, nous souhaitons faire découvrir notre culture culinaire aux visiteurs du Maroc ainsi qu'aux personnes venant d'autres pays,</p>
+                    <p>afin de partager avec eux l'authenticité et la diversité du patrimoine gastronomique marocain.</p>
+                    <a href="#" class="btn tab-link" data-tab="contact">Nous rendre visite</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Onglet Menu -->
+        <div class="tab-content" id="menu-tab">
+            <h2 class="text-center">Notre Menu</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Tous</button>
+                <button class="category-btn" data-category="entrees">Entrées</button>
+                <button class="category-btn" data-category="plats">Plats principaux</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="boissons">Boissons</button>
+            </div>
+            
+            <div class="menu-items" id="menuItems">
+                <!-- Les éléments du menu seront générés par JavaScript -->
+            </div>
+        </div>
+
+        <!-- Onglet Galerie -->
+        <div class="tab-content" id="gallery-tab">
+            <h2 class="text-center">Notre Galerie</h2>
+            <p class="text-center" style="margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Découvrez l'ambiance de notre restaurant, nos plats signature et nos événements spéciaux. Les images changent automatiquement toutes les 2 secondes.
+            </p>
+            
+            <div class="gallery-container">
+                <div class="gallery-slider" id="gallerySlider">
+                    <!-- Les images seront ajoutées dynamiquement par JavaScript -->
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn prev-btn" id="galleryPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="gallery-btn next-btn" id="galleryNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="gallery-dots" id="galleryDots">
+                    <!-- Les points seront ajoutés dynamiquement par JavaScript -->
+                </div>
+                
+                <div class="gallery-info">
+                    <p>Appuyez sur les flèches pour naviguer ou cliquez sur les points. La galerie tourne automatiquement.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Onglet Contact -->
+        <div class="tab-content" id="contact-tab">
+            <h2 class="text-center">Contactez-nous</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>123 Avenue Mohammed V, Marrakech, Maroc</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>+212 6 51 209112</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hajikar@gemail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Horaires d'ouverture</h3>
+                            <p>Lundi - Dimanche: 11h00 - 00h00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Réserver une table</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Votre email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Votre téléphone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="date" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="time" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="number" class="form-control" placeholder="Nombre de personnes" min="1" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Message spécial (optionnel)"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Réserver maintenant</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Onglet Témoignages -->
+        <div class="tab-content" id="testimonials-tab">
+            <h2 class="text-center">Avis de nos clients</h2>
+            
+            <div class="section-intro">
+                <p>Nous sommes fiers de la satisfaction de nos clients. Découvrez leurs expériences authentiques et partagez la vôtre pour aider d'autres amateurs de cuisine marocaine.</p>
+            </div>
+            
+            <!-- Résumé des notes -->
+            <div class="rating-summary">
+                <div class="overall-rating">
+                    <div class="rating-number" id="averageRating">5</div>
+                    <div class="rating-stars" id="averageStars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                
+                <div class="rating-details">
+                    <div class="rating-item">
+                        <span>Excellente</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 75%"></div>
+                        </div>
+                        <span>75%</span>
+                    </div>
+                    
+                    <div class="rating-item">
+                        <span>Très bien</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 20%"></div>
+                        </div>
+                        <span>20%</span>
+                    </div>
+                    
+                    <div class="rating-item">
+                        <span>Moyenne</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 4%"></div>
+                        </div>
+                        <span>4%</span>
+                    </div>
+                    
+                    <div class="rating-item">
+                        <span>Passable</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 1%"></div>
+                        </div>
+                        <span>1%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Filtres -->
+            <div class="testimonial-filters">
+                <button class="filter-btn active" data-filter="all">Tous les avis</button>
+                <button class="filter-btn" data-filter="5">5 étoiles</button>
+                <button class="filter-btn" data-filter="4">4 étoiles</button>
+                <button class="filter-btn" data-filter="3">3 étoiles</button>
+                <button class="filter-btn" data-filter="2">2 étoiles</button>
+                <button class="filter-btn" data-filter="1">1 étoile</button>
+            </div>
+            
+            <!-- Liste des témoignages -->
+            <div class="testimonials-list" id="testimonialsList">
+                <!-- Les témoignages seront générés par JavaScript -->
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <!-- La pagination sera générée par JavaScript -->
+            </div>
+            
+            <!-- Formulaire d'ajout de témoignage -->
+            <div class="add-testimonial">
+                <h3>Partagez votre expérience</h3>
+                
+                <div class="rating-input">
+                    <p>Votre note :</p>
+                    <div class="star-rating" id="starRating">
+                        <span class="star" data-value="1"><i class="far fa-star"></i></span>
+                        <span class="star" data-value="2"><i class="far fa-star"></i></span>
+                        <span class="star" data-value="3"><i class="far fa-star"></i></span>
+                        <span class="star" data-value="4"><i class="far fa-star"></i></span>
+                        <span class="star" data-value="5"><i class="far fa-star"></i></span>
+                    </div>
+                    <input type="hidden" id="userRating" value="0">
+                </div>
+                
+                <form id="testimonialForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="userName" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="userEmail" placeholder="Votre email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" class="form-control" id="userVisit" placeholder="Date de votre visite (ex: Juin 2025)">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea class="form-control" id="userComment" placeholder="Votre commentaire" required></textarea>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="btn">Publier votre témoignage</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo"><img src="image.png" alt="photo" width="50px"></div>
+                    <p>Restaurant de cuisine marocaine traditionnelle depuis 2025. Nous nous engageons à offrir une expérience culinaire authentique dans une atmosphère chaleureuse.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#" class="tab-link" data-tab="about">À propos</a></li>
+                        <li><a href="#" class="tab-link" data-tab="menu">Menu</a></li>
+                        <li><a href="#" class="tab-link" data-tab="gallery">Galerie</a></li>
+                        <li><a href="#" class="tab-link" data-tab="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-hours">
+                    <h3>Horaires</h3>
+                    <p>Lundi - Dimanche: 11h00 - 00h00</p>
+                    <p>Service continu</p>
+                    <p>Réservation recommandée</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Restaurant Hajikar. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+   
